@@ -1,0 +1,6 @@
+{
+  "name": "FindMyKOL",
+  "description": "Discover the right Key Opinion Leaders, analyze their performance, compare collaboration rates, and build meaningful partnerships with FindMyKOL. Your KOL, Your Call.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

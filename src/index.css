@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-pine-black: #22393C;
+  --color-fog-horizon: #46707E;
+  --color-pale-moss: #6B8B81;
+  --color-sage: #AFBB98;
+  --color-morning-clay: #CCCDB9;
+  --color-off-white: #F7F8F2;
+  --color-sun-cream: #F2D46B;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F7F8F2;
+    color: #22393C;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes koalaFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+.animate-koala-float {
+  animation: koalaFloat 5.2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-koala-float {
+    animation: none;
+  }
+}
+
+/* Subtle custom scrollbar for horizontal KOL preview track */
+.kol-scroll-track::-webkit-scrollbar {
+  height: 6px;
+}
+
+.kol-scroll-track::-webkit-scrollbar-track {
+  background: #ECEEE4;
+  border-radius: 9999px;
+}
+
+.kol-scroll-track::-webkit-scrollbar-thumb {
+  background: #AFBB98;
+  border-radius: 9999px;
+}
+
+.kol-scroll-track::-webkit-scrollbar-thumb:hover {
+  background: #6B8B81;
+}
